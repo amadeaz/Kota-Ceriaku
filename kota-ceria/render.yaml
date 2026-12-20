@@ -1,0 +1,17 @@
+# Blueprint Render.com. Disk permanen umumnya hanya tersedia di paket berbayar -> cek harga terbaru di render.com.
+services:
+  - type: web
+    name: kota-ceria-api
+    runtime: docker
+    healthCheckPath: /healthz
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATA_DIR
+        value: /data
+      - key: ADMIN_TOKEN
+        generateValue: true
+    disk:
+      name: kc-data
+      mountPath: /data
+      sizeGB: 1

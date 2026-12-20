@@ -1,0 +1,13 @@
+{
+  "name": "kota-ceria",
+  "version": "2.0.0",
+  "description": "KOTA CERIA - game belajar SD kelas 1-6",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:publik": "node build-publik.js",
+    "test": "node smoke-test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
